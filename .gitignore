@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+data/Online_Retail.xlsx
+data/online_retail_clean.csv
+data/rfm_segments.csv
+__pycache__/
+*.pyc

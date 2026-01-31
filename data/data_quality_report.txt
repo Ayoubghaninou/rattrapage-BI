@@ -1,0 +1,145 @@
+=== Rapport de qualité des données (AVANT nettoyage) ===
+
+Nombre de lignes : 541909
+Nombre de colonnes : 8
+
+Colonnes : ['InvoiceNo', 'StockCode', 'Description', 'Quantity', 'InvoiceDate', 'UnitPrice', 'CustomerID', 'Country']
+
+Types :
+InvoiceNo              object
+StockCode              object
+Description            object
+Quantity                int64
+InvoiceDate    datetime64[ns]
+UnitPrice             float64
+CustomerID            float64
+Country                object
+
+Valeurs manquantes :
+InvoiceNo           0
+StockCode           0
+Description      1454
+Quantity            0
+InvoiceDate         0
+UnitPrice           0
+CustomerID     135080
+Country             0
+
+Pourcentage manquant :
+InvoiceNo       0.00
+StockCode       0.00
+Description     0.27
+Quantity        0.00
+InvoiceDate     0.00
+UnitPrice       0.00
+CustomerID     24.93
+Country         0.00
+
+Doublons : 5268
+
+Statistiques descriptives :
+            Quantity                    InvoiceDate      UnitPrice     CustomerID
+count  541909.000000                         541909  541909.000000  406829.000000
+mean        9.552250  2011-07-04 13:34:57.156386048       4.611114   15287.690570
+min    -80995.000000            2010-12-01 08:26:00  -11062.060000   12346.000000
+25%         1.000000            2011-03-28 11:34:00       1.250000   13953.000000
+50%         3.000000            2011-07-19 17:17:00       2.080000   15152.000000
+75%        10.000000            2011-10-19 11:27:00       4.130000   16791.000000
+max     80995.000000            2011-12-09 12:50:00   38970.000000   18287.000000
+std       218.081158                            NaN      96.759853    1713.600303
+
+Pays (top 10) :
+Country
+United Kingdom    495478
+Germany             9495
+France              8557
+EIRE                8196
+Spain               2533
+Netherlands         2371
+Belgium             2069
+Switzerland         2002
+Portugal            1519
+Australia           1259
+
+================================================================================
+
+=== Rapport de qualité des données (APRÈS nettoyage) ===
+
+Nombre de lignes : 392692
+Nombre de colonnes : 14
+
+Colonnes : ['InvoiceNo', 'StockCode', 'Description', 'Quantity', 'InvoiceDate', 'UnitPrice', 'CustomerID', 'Country', 'TotalAmount', 'Year', 'Month', 'DayOfWeek', 'Hour', 'YearMonth']
+
+Types :
+InvoiceNo              object
+StockCode              object
+Description            object
+Quantity                int64
+InvoiceDate    datetime64[ns]
+UnitPrice             float64
+CustomerID              int64
+Country                object
+TotalAmount           float64
+Year                    int32
+Month                   int32
+DayOfWeek               int32
+Hour                    int32
+YearMonth              object
+
+Valeurs manquantes :
+InvoiceNo      0
+StockCode      0
+Description    0
+Quantity       0
+InvoiceDate    0
+UnitPrice      0
+CustomerID     0
+Country        0
+TotalAmount    0
+Year           0
+Month          0
+DayOfWeek      0
+Hour           0
+YearMonth      0
+
+Pourcentage manquant :
+InvoiceNo      0.0
+StockCode      0.0
+Description    0.0
+Quantity       0.0
+InvoiceDate    0.0
+UnitPrice      0.0
+CustomerID     0.0
+Country        0.0
+TotalAmount    0.0
+Year           0.0
+Month          0.0
+DayOfWeek      0.0
+Hour           0.0
+YearMonth      0.0
+
+Doublons : 0
+
+Statistiques descriptives :
+            Quantity                    InvoiceDate      UnitPrice     CustomerID    TotalAmount           Year          Month      DayOfWeek           Hour
+count  392692.000000                         392692  392692.000000  392692.000000  392692.000000  392692.000000  392692.000000  392692.000000  392692.000000
+mean       13.119702  2011-07-10 19:13:07.771892480       3.125914   15287.843865      22.631500    2010.934631       7.601871       2.606911      12.721532
+min         1.000000            2010-12-01 08:26:00       0.001000   12346.000000       0.001000    2010.000000       1.000000       0.000000       6.000000
+25%         2.000000            2011-04-07 11:12:00       1.250000   13955.000000       4.950000    2011.000000       5.000000       1.000000      11.000000
+50%         6.000000            2011-07-31 12:02:00       1.950000   15150.000000      12.450000    2011.000000       8.000000       2.000000      13.000000
+75%        12.000000            2011-10-20 12:53:00       3.750000   16791.000000      19.800000    2011.000000      11.000000       4.000000      14.000000
+max     80995.000000            2011-12-09 12:50:00    8142.750000   18287.000000  168469.600000    2011.000000      12.000000       6.000000      20.000000
+std       180.492832                            NaN      22.241836    1713.539549     311.099224       0.247177       3.415015       1.923929       2.276661
+
+Pays (top 10) :
+Country
+United Kingdom    349203
+Germany             9025
+France              8326
+EIRE                7226
+Spain               2479
+Netherlands         2359
+Belgium             2031
+Switzerland         1841
+Portugal            1453
+Australia           1181
